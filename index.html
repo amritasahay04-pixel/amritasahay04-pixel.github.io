@@ -1,0 +1,733 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Amrita Sahay | QA Automation Engineer</title>
+
+<meta name="description"
+content="Amrita Sahay - ISTQB Certified QA Automation Engineer specializing in Karate UI Automation, API Automation, Java and Manual Testing."/>
+
+<meta name="keywords"
+content="Karate Framework, Karate UI Automation, API Automation, Java, QA Engineer, Manual Testing, ISTQB, Maven"/>
+
+<style>
+:root {
+  --bg: #080e1b;
+  --surface: #111c2f;
+  --surface2: #16243a;
+  --border: #293950;
+  --blue: #60a5fa;
+  --bright: #3b82f6;
+  --white: #f1f5f9;
+  --muted: #a9b8cc;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html { scroll-behavior: smooth; }
+
+body {
+  background: var(--bg);
+  color: var(--white);
+  font-family: Inter, Arial, sans-serif;
+  line-height: 1.7;
+}
+
+a {
+  color: var(--blue);
+  text-decoration: none;
+}
+
+.container {
+  width: min(1100px, 90%);
+  margin: auto;
+}
+
+header {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  background: rgba(8,14,27,.96);
+  border-bottom: 1px solid var(--border);
+  backdrop-filter: blur(12px);
+}
+
+nav {
+  min-height: 72px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+}
+
+.logo {
+  font-size: 21px;
+  font-weight: 800;
+  color: white;
+}
+
+.logo span { color: var(--blue); }
+
+.navlinks {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.navlinks a {
+  font-size: 13px;
+  color: var(--muted);
+}
+
+.navlinks a:hover { color: var(--blue); }
+
+.hero {
+  padding: 100px 0 90px;
+  display: grid;
+  grid-template-columns: 1.5fr .7fr;
+  align-items: center;
+  gap: 45px;
+}
+
+.eyebrow {
+  color: var(--blue);
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+h1 {
+  font-size: clamp(40px, 6vw, 65px);
+  line-height: 1.13;
+  margin: 18px 0;
+}
+
+h1 span { color: var(--blue); }
+
+.hero p {
+  color: var(--muted);
+  max-width: 660px;
+  font-size: 16px;
+}
+
+.photo {
+  width: 230px;
+  height: 270px;
+  margin: auto;
+  border-radius: 22px;
+  border: 2px solid #31517a;
+  background: linear-gradient(145deg,#19375d,#111c2f);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow: hidden;
+  color: #93c5fd;
+  font-size: 55px;
+  font-weight: bold;
+}
+
+.photo img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.btn {
+  display: inline-block;
+  padding: 12px 22px;
+  border-radius: 7px;
+  background: var(--bright);
+  color: white;
+  font-weight: 600;
+  margin: 22px 8px 0 0;
+  font-size: 14px;
+}
+
+.btn.secondary {
+  background: transparent;
+  border: 1px solid var(--border);
+}
+
+.btn:hover { opacity: .85; }
+
+.tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 9px;
+  margin-top: 20px;
+}
+
+.tag {
+  color: #93c5fd;
+  background: #172b49;
+  border: 1px solid #263f61;
+  border-radius: 30px;
+  padding: 5px 12px;
+  font-size: 12px;
+}
+
+section {
+  padding: 75px 0;
+  border-top: 1px solid var(--border);
+}
+
+h2 {
+  font-size: 31px;
+  margin-bottom: 25px;
+}
+
+h3 {
+  font-size: 19px;
+  margin-bottom: 12px;
+}
+
+.muted { color: var(--muted); }
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit,minmax(235px,1fr));
+  gap: 18px;
+}
+
+.card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  padding: 24px;
+  border-radius: 13px;
+}
+
+.card p, .card li {
+  color: var(--muted);
+  font-size: 14px;
+}
+
+.card ul {
+  padding-left: 19px;
+  margin-top: 12px;
+}
+
+.card:hover {
+  border-color: #4779b8;
+  transform: translateY(-2px);
+  transition: .2s;
+}
+
+.project {
+  border-color: #31517a;
+}
+
+.project-label {
+  color: var(--blue);
+  font-size: 11px;
+  letter-spacing: 1.5px;
+  font-weight: bold;
+  margin-bottom: 12px;
+}
+
+.project-link {
+  display: inline-block;
+  margin-top: 18px;
+  font-size: 14px;
+  font-weight: bold;
+}
+
+.cert {
+  border-left: 4px solid var(--blue);
+}
+
+.contact {
+  background: var(--surface);
+  padding: 30px;
+  border-radius: 14px;
+  border: 1px solid var(--border);
+}
+
+.contact p { margin: 10px 0; }
+
+footer {
+  text-align: center;
+  padding: 35px 0;
+  color: #8494aa;
+  font-size: 13px;
+}
+
+@media(max-width:750px) {
+  nav {
+    padding: 15px 0;
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .navlinks { gap: 12px; }
+
+  .hero {
+    grid-template-columns: 1fr;
+    padding: 65px 0;
+  }
+
+  .photo {
+    grid-row: 1;
+    width: 170px;
+    height: 190px;
+  }
+
+  section { padding: 55px 0; }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<div class="container">
+<nav>
+<div class="logo">AMRITA SAHAY<span>.</span></div>
+
+<div class="navlinks">
+
+<a href="#about">About</a>
+<a href="#skills">Skills</a>
+<a href="#projects">Projects</a>
+<a href="#experience">Experience</a>
+<a href="#education">Education</a>
+<a href="#certification">Certification</a>
+<a href="#contact">Contact</a>
+</div>
+</nav>
+</div>
+</header>
+
+<main class="container">
+
+<!-- HERO -->
+
+<div class="hero">
+
+<div>
+<div class="eyebrow">
+ISTQB CERTIFIED QA AUTOMATION ENGINEER
+</div>
+
+<h1>
+Hi, I'm Amrita Sahay.<br>
+<span>Quality through Automation.</span>
+</h1>
+
+<p>
+I specialize in Karate Framework-based UI and API automation,
+with 4.6 years of hands-on experience using Karate UI with Java.
+I build reusable automation solutions, validate application
+workflows and help improve software quality.
+</p>
+
+<div class="tags">
+<span class="tag">Karate UI Automation</span>
+<span class="tag">API Automation</span>
+<span class="tag">Java</span>
+<span class="tag">Maven</span>
+<span class="tag">Manual QA</span>
+</div>
+
+<a class="btn" href="#projects">Explore My Projects →</a>
+<a class="btn secondary" href="#contact">Contact Me</a>
+</div>
+
+<!-- Replace the initials with your photograph -->
+<div class="photo">
+<img src="https://uploads.onecompiler.io/45dbynnj4/45dbzubdy/amrita-photo.JPG"
+alt="Amrita Sahay professional photograph"
+onerror="this.style.display='none';this.parentElement.textContent='AS';">
+</div>
+
+</div>
+
+<!-- ABOUT -->
+
+<section id="about">
+<h2>About Me</h2>
+
+<p class="muted">
+I'm Amrita Sahay, an ISTQB Certified Tester – Foundation
+Level (CTFL), specializing in software quality assurance
+and test automation.
+
+I have 4.6 years of hands-on experience working with
+Karate Framework, primarily in UI automation using
+Karate UI with Java, along with API automation.
+
+My experience includes designing reusable feature files,
+Java integration, Maven, test data management, parallel
+execution, CI/CD integration, reporting, logging and
+database validation.
+
+I also work with Playwright, JavaScript, Selenium WebDriver,
+Postman, Swagger, Jira and GitHub Actions.
+
+I enjoy building maintainable automation frameworks,
+validating end-to-end workflows and identifying defects
+that improve software reliability.
+</p>
+</section>
+
+<!-- SKILLS -->
+
+<section id="skills">
+<h2>Technical Skills & Expertise</h2>
+
+<div class="grid">
+
+<div class="card">
+<h3>Karate UI Automation</h3>
+<p>
+Primary specialization in browser-based automation
+using Karate UI and Java.
+</p>
+<ul>
+<li>UI test scenarios</li>
+<li>Reusable feature files</li>
+<li>Java integration</li>
+<li>Browser workflow validation</li>
+</ul>
+</div>
+
+<div class="card">
+<h3>API Automation</h3>
+<p>
+REST API automation and validation using Karate DSL.
+</p>
+<ul>
+<li>API functional testing</li>
+<li>HTTP methods and status codes</li>
+<li>JSON response validation</li>
+<li>Positive and negative scenarios</li>
+</ul>
+</div>
+
+<div class="card">
+<h3>Framework Development</h3>
+<p>
+Reusable automation architecture and test framework practices.
+</p>
+<ul>
+<li>Java integration</li>
+<li>Maven configuration</li>
+<li>Reusable feature files</li>
+<li>Test data management</li>
+</ul>
+</div>
+
+<div class="card">
+<h3>Test Execution & CI/CD</h3>
+<p>
+Automation execution, reporting and integration.
+</p>
+<ul>
+<li>Parallel execution</li>
+<li>CI/CD integration</li>
+<li>Reporting and logging</li>
+<li>Database validation</li>
+</ul>
+</div>
+
+<div class="card">
+<h3>Manual Testing</h3>
+<p>
+Structured testing and defect documentation.
+</p>
+<ul>
+<li>Functional testing</li>
+<li>Regression testing</li>
+<li>Test case design</li>
+<li>Bug reporting</li>
+</ul>
+</div>
+
+<div class="card">
+<h3>Additional Tools</h3>
+<p>Additional automation and QA technologies.</p>
+<ul>
+<li>Playwright and JavaScript</li>
+<li>Selenium WebDriver</li>
+<li>Postman and Swagger</li>
+<li>Jira and GitHub Actions</li>
+</ul>
+</div>
+
+</div>
+</section>
+
+<!-- SERVICES -->
+
+<section id="services">
+<h2>QA Services</h2>
+
+<div class="grid">
+
+<div class="card">
+<h3>Karate UI Automation</h3>
+<p>
+Automated web application workflows using Karate UI
+with Java, reusable test scripts and structured execution.
+</p>
+</div>
+
+<div class="card">
+<h3>Karate API Automation</h3>
+<p>
+REST API automation, response validation, reusable
+features and functional API scenarios.
+</p>
+</div>
+
+<div class="card">
+<h3>Manual Website Testing</h3>
+<p>
+Functional, regression and exploratory testing
+with detailed defect documentation.
+</p>
+</div>
+
+<div class="card">
+<h3>API Testing</h3>
+<p>
+REST API validation using Postman and Swagger,
+including positive and negative test scenarios.
+</p>
+</div>
+
+<div class="card">
+<h3>Automation Framework Support</h3>
+<p>
+Reusable features, Java integration, Maven,
+test data and execution organization.
+</p>
+</div>
+
+<div class="card">
+<h3>Test Documentation</h3>
+<p>
+Test scenarios, execution summaries,
+bug reports and testing evidence.
+</p>
+</div>
+
+</div>
+</section>
+
+<!-- PROJECTS -->
+
+<section id="projects">
+<h2>Featured Projects</h2>
+
+<div class="grid">
+
+<div class="card project">
+<div class="project-label">
+API AUTOMATION PROJECT
+</div>
+
+<h3>SecureBank QA</h3>
+
+<p>
+A Java and Karate-based API automation project
+demonstrating REST API validation and banking
+application test scenarios.
+</p>
+
+<ul>
+<li>Authentication and login scenarios</li>
+<li>Customer and account operations</li>
+<li>Financial transaction validation</li>
+<li>JSON response and schema validation</li>
+<li>Reusable Karate features</li>
+</ul>
+
+<div class="tags">
+<span class="tag">Java</span>
+<span class="tag">Karate</span>
+<span class="tag">Maven</span>
+<span class="tag">REST API</span>
+</div>
+
+<a class="project-link"
+href="https://github.com/amritasahay04-pixel/securebank-qa"
+target="_blank" rel="noopener">
+View GitHub Repository →
+</a>
+</div>
+
+<div class="card project">
+<div class="project-label">
+UI AUTOMATION PROJECT
+</div>
+
+<h3>ParaBank – Playwright Automation</h3>
+
+<p>
+A web UI automation project using Playwright,
+JavaScript and Page Object Model for the
+ParaBank demo banking application.
+</p>
+
+<ul>
+<li>Login and registration workflows</li>
+<li>Account opening and fund transfer</li>
+<li>Reusable page objects</li>
+<li>Browser automation</li>
+<li>Test reporting</li>
+</ul>
+
+<div class="tags">
+<span class="tag">Playwright</span>
+<span class="tag">JavaScript</span>
+<span class="tag">Node.js</span>
+<span class="tag">POM</span>
+</div>
+
+<a class="project-link"
+href="https://github.com/amritasahay04-pixel/Projectparabank"
+target="_blank" rel="noopener">
+View GitHub Repository →
+</a>
+</div>
+
+</div>
+
+<p class="muted" style="margin-top:20px;font-size:13px">
+These are practical project demonstrations, not paid client engagements.
+</p>
+
+</section>
+
+<!-- CERTIFICATION -->
+
+<section id="certification">
+  <h2>Certification</h2>
+
+  <div class="card cert">
+    <h3>ISTQB Certified Tester – Foundation Level (CTFL)</h3>
+    <p class="muted">
+      International Software Testing Qualifications Board
+      Foundation Level certification.
+    </p>
+  </div>
+
+  <div class="card cert" style="margin-top:18px;">
+    <h3>Playwright with JavaScript</h3>
+    <p class="muted">Uncodemy | 2025</p>
+  </div>
+</section>
+
+<!-- PROFESSIONAL EXPERIENCE -->
+
+<section id="experience">
+  <h2>Professional Experience</h2>
+
+  <div class="card">
+    <h3>ConnectWise LLP</h3>
+    <p><strong>Software Test Engineer | July 2023 – July 18, 2025</strong></p>
+    <p><strong>Quality Engineer | September 2022 – July 2023</strong></p>
+    <ul>
+      <li>Worked on a finance-domain SaaS application.</li>
+      <li>Developed UI and API automation using Karate.</li>
+      <li>Automated 30+ UI regression scenarios.</li>
+      <li>Reduced recurring manual regression effort by approximately 20–25%.</li>
+      <li>Worked with Postman, Java, Maven and GitLab CI.</li>
+    </ul>
+  </div>
+
+  <div class="card" style="margin-top:18px;">
+    <h3>Capgemini</h3>
+    <p><strong>Senior Analyst | April 2022 – September 2022</strong></p>
+    <ul>
+      <li>Created 100+ automated test cases.</li>
+      <li>Worked with Robot Framework, Python and Selenium.</li>
+      <li>Executed regression testing through Jenkins CI.</li>
+    </ul>
+  </div>
+
+  <div class="card" style="margin-top:18px;">
+    <h3>Xapotech Systems Pvt. Ltd.</h3>
+    <p><strong>Software Test Engineer | December 2020 – March 2022</strong></p>
+    <ul>
+      <li>Created and executed 150+ test cases.</li>
+      <li>Performed functional, regression and end-to-end testing.</li>
+      <li>Documented defects and verified fixes.</li>
+    </ul>
+  </div>
+</section>
+
+<!-- EDUCATION -->
+
+<section id="education">
+  <h2>Education</h2>
+
+  <div class="card">
+    <h3>Bachelor of Engineering (B.E.)</h3>
+    <p class="muted">Visvesvaraya Technological University</p>
+  </div>
+</section>
+
+
+<!-- CONTACT -->
+
+<section id="contact">
+<h2>Let's Work Together</h2>
+
+<div class="contact">
+
+<p class="muted">
+Looking for support with Karate UI automation,
+API testing, automation frameworks or manual QA?
+Let's discuss your requirements.
+</p>
+
+<p>
+<strong>Email:</strong>
+<a href="mailto:amritasahay04@gmail.com">
+amritasahay04@gmail.com
+</a>
+</p>
+
+<p>
+<strong>LinkedIn:</strong>
+<a href="https://www.linkedin.com/in/amrita-sahay-93113b120/"
+   target="_blank"
+   rel="noopener noreferrer">
+   LinkedIn Profile ↗
+</a>
+</p>
+
+<p>
+<strong>GitHub:</strong>
+<a href="https://github.com/amritasahay04-pixel"
+target="_blank" rel="noopener">
+Explore my repositories
+</a>
+</p>
+
+<a class="btn"
+href="mailto:amritasahay04@gmail.com?subject=QA%20Automation%20Project%20Inquiry">
+Email Me →
+</a>
+
+</div>
+</section>
+
+</main>
+
+<footer>
+© 2026 Amrita Sahay · QA Automation Engineer
+<br>
+ISTQB Certified · Karate Framework Specialist
+</footer>
+
+</body>
+</html>
